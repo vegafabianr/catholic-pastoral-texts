@@ -2,7 +2,9 @@
 
 [Español](#español) · [English](#english)
 
-![The four functions: topics and works of the corpus on a map of what their passages do](figures/four_functions_en_half.png)
+**[Ver la figura en grande / See the figure full size →](https://vegafabianr.github.io/catholic-pastoral-texts/cartography/)** · [PDF](figures/four_functions_en.pdf)
+
+[![The four functions: topics and works of the corpus on a map of what their passages do](figures/four_functions_en_half.png)](https://vegafabianr.github.io/catholic-pastoral-texts/cartography/)
 
 ## Español
 

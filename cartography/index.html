@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The four functions: a cartography of early modern Catholic texts · Fabián R. Vega</title>
+<style>
+  body {margin: 0; background: #fff; color: #222; font: 16px/1.5 Georgia, serif;}
+  header {max-width: 60rem; margin: 0 auto; padding: 1rem 1rem 0.5rem;}
+  h1 {font-size: 1.3rem; font-weight: normal; margin: 0 0 0.3rem;}
+  p {margin: 0 0 0.5rem; font-size: 0.95rem; color: #444;}
+  a {color: #444;}
+  #visor {overflow: auto; cursor: zoom-in; text-align: center;}
+  #visor img {width: 100%; max-width: 100vw; height: auto; display: block;}
+  #visor.grande {cursor: zoom-out;}
+  #visor.grande img {width: auto; max-width: none;}
+</style>
+</head>
+<body>
+<header>
+  <h1>The four functions: what early modern Catholic texts in Spanish do</h1>
+  <p>151 texts split into 250-word passages, embedded with a language model and grouped into four functions: interiorise, regulate, venerate, legitimise.
+     Click the figure to see it at full size (on a phone, pinch to zoom).</p>
+  <p><a href="figures/four_functions_en.pdf">PDF (vector)</a> ·
+     <a href="https://github.com/vegafabianr/catholic-pastoral-texts/tree/main/cartography">Method, notebooks and data</a> ·
+     <a href="https://github.com/vegafabianr/catholic-pastoral-texts">The corpus</a> · Fabián R. Vega</p>
+</header>
+<div id="visor"><img src="figures/four_functions_en_large.png" alt="Topics and works of the corpus on a map of four functions: interiorise, regulate, venerate, legitimise"></div>
+<script>
+  // Click toggles between fit-to-screen and full size:
+  var visor = document.getElementById("visor");
+  visor.onclick = function () { visor.classList.toggle("grande"); };
+</script>
+</body>
+</html>

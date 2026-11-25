@@ -1,6 +1,6 @@
 # A corpus of early modern Catholic texts in Spanish, from nineteenth- and twentieth-century editions
 
-[Español](#español) · [English](#english)
+[Español](#español) · [English](#english) · **[Cartografía del corpus / Cartography of the corpus →](https://vegafabianr.github.io/catholic-pastoral-texts/cartography/)**
 
 [![Abrir en Colab / Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vegafabianr/catholic-pastoral-texts/blob/main/primeros-pasos.ipynb) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24373812.svg)](https://doi.org/10.5281/zenodo.24373812)
 
