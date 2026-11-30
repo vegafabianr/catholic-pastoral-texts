@@ -1,4 +1,4 @@
-# A corpus of early modern Catholic texts in Spanish, from nineteenth- and twentieth-century editions
+# A corpus of early modern Catholic pastoral texts in Spanish
 
 [Español](#español) · [English](#english) · **[Cartografía del corpus / Cartography of the corpus →](https://vegafabianr.github.io/catholic-pastoral-texts/cartography/)**
 
